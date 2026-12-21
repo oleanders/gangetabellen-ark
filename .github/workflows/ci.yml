@@ -21,9 +21,9 @@ jobs:
           npm run build
 
       - name: Publish web
-        uses: w9jds/firebase-action@master
+        uses: w9jds/firebase-action@v16.0.1
         with:
           args: deploy --only "hosting:gangeark"
         env:
-          FIREBASE_TOKEN: ${{secrets.firebase_token}}
+          GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
           PROJECT_ID: eidjord
